@@ -13,3 +13,11 @@ weekly_hours = converted_hours * 7
 
 # Task 4: Display the result clearly
 print(f"Based on today, you're on track to game approximately {weekly_hours:.1f} hours this week!")
+
+# Task 5: Add simple error handling 
+try:
+    hours = float(hours)
+except ValueError:
+    print("Please enter a valid number.")
+    exit()
+

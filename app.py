@@ -10,3 +10,6 @@ hours = input("How many hours did you game today?")
 # Task 3: Convert Input & Perform a Calculation 
 converted_hours = float(hours)
 weekly_hours = converted_hours * 7
+
+# Task 4: Display the result clearly
+print(f"Based on today, you're on track to game approximately {weekly_hours:.1f} hours this week!")
